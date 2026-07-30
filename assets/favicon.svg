@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#16a34a"/>
+  <!-- mountain ridge -->
+  <path d="M6 46 L22 22 L31 35 L40 16 L58 46 Z" fill="#ffffff"/>
+  <path d="M22 22 L31 35 L26 46 H14 Z" fill="#d1fae5"/>
+  <!-- summit flag -->
+  <path d="M40 16 V8 l7 2.5 L40 13" fill="#14532d"/>
+</svg>

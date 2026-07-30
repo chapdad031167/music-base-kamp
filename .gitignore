@@ -1,0 +1,12 @@
+# Unreferenced source files — not part of the deployed site
+mike-kamper.jpg
+guitar.avif
+bass.avif
+piano.avif
+music-base-kamp-site-prompt.md
+
+# Local tooling
+.claude/
+
+# Reference screenshot (outdated content)
+Music_Base_Kamp_site.jpg
