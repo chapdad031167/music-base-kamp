@@ -1,66 +1,37 @@
 # Music Base Kamp — Next Steps (as of July 30, 2026)
 
-## Where things stand
+## Live site: https://musicbasekamp.netlify.app
 
-Site is content-complete and client-approved. **Deploy prep is done:**
+Deployed via Netlify (project `musicbasekamp`, team ChapDad), auto-deploys on
+every push to `main` at https://github.com/chapdad031167/music-base-kamp.
+Site verified live: content, assets, structured data, thanks page all good.
+SEO pass done against the netlify.app URL (canonical, og:url, absolute
+og:image, JSON-LD url, robots.txt, sitemap.xml).
 
-- Contact form is wired for Netlify Forms (honeypot + redirect to `thanks.html`)
-- `.gitignore` excludes the unreferenced source files
-- Git repo initialized with the initial commit
-- Hosting decision: Netlify free tier (account created)
+## Remaining — Josh, in Netlify (new UI: click the project, then left sidebar)
 
-## Step 1 — Josh, from your phone: create the GitHub repo
+1. **Forms → Enable form detection**, then **Deploys → Trigger deploy →
+   Deploy project** (the rebuild is what registers the form)
+2. **Project configuration → Notifications → Form submission notifications →
+   Add notification → Email** → mckamper@gmail.com
+3. Submit a **test message** through the live contact form → confirm it shows
+   under Forms and the email arrives (check spam the first time)
+4. Housekeeping: delete the duplicate project `musicbasekampold`
+   (open it → Project configuration → General → Danger zone → Delete project)
 
-1. In a mobile browser: github.com → **+** → **New repository**
-2. Name: `music-base-kamp` · visibility: **Private** is fine
-3. **Do NOT check** "Add a README" or any other init option — the repo must be empty
-4. Create it, then send Claude the repo URL (looks like
-   `https://github.com/YOUR-USERNAME/music-base-kamp`)
+## Remaining — decisions/marketing
 
-Claude will push the site to it from the PC (GitHub credentials are already
-cached on this machine).
-
-## Step 2 — Josh, from your phone: connect Netlify
-
-1. app.netlify.com → **Add new site → Import an existing project → GitHub**
-2. Authorize Netlify's GitHub access when prompted, pick `music-base-kamp`
-3. Leave build command **empty**, publish directory **root** — just Deploy
-4. Then two form settings (Site configuration → Forms):
-   - **Enable form detection**, then trigger a redeploy
-     (Deploys → Trigger deploy) so Netlify registers the form
-   - **Form notifications** → add email notification to `mckamper@gmail.com`
-5. Optional: Site configuration → Change site name to pick the subdomain
-   (e.g. `musicbasekamp.netlify.app`)
-6. Send Claude the live URL
-
-## Step 3 — Claude: post-deploy checks
-
-- Fetch the live site, confirm assets/meta load correctly
-- Josh sends a test form submission → confirm it lands in Netlify → Forms
-  and the email notification arrives
-- Test call/text links from a real phone
-- Lighthouse pass
-
-## Step 4 — Domain (in Mike's court)
-
-If Mike buys a domain: attach in Netlify (Domain management, free HTTPS), then
-Claude does the SEO pass: `og:url`, absolute `og:image`, canonical, JSON-LD
-`url`, `robots.txt`, `sitemap.xml`.
-
-## Step 5 — Local discoverability (Mike, after launch)
-
-Google Business Profile + Bing Places, same phone (814-558-6074) and site URL.
+- **Custom domain** (Mike's call): buy → attach in Netlify (Domain management,
+  free HTTPS) → then find-and-replace `musicbasekamp.netlify.app` in
+  index.html, robots.txt, sitemap.xml (see README)
+- **Google Business Profile** (biggest local-SEO win): business.google.com,
+  service-area business, phone 814-558-6074, URL musicbasekamp.netlify.app —
+  same details everywhere. Bing Places as a bonus.
+- Optional later: Google Search Console (submit the sitemap), testimonials
+  section, privacy-friendly analytics.
 
 ## Working from the Claude mobile app
 
-Once the repo is on GitHub, site edits can be made away from the PC:
-claude.ai/code (or the Code tab in the Claude app) → connect GitHub → select
-`music-base-kamp` → cloud sessions edit the repo directly, and every push
-auto-deploys via Netlify. This file + README.md carry the project context for
-those sessions.
-
-## Parked / future
-
-- Mike may want bio copy tweaks later
-- Testimonials section once quotes exist (fits between About and How It Works)
-- Optional privacy-friendly analytics (GoatCounter / Plausible)
+claude.ai/code (or the Claude app's Code tab) → connect GitHub → select
+`music-base-kamp` → cloud sessions edit the repo; every push auto-deploys.
+This file + README.md carry project context for those sessions.

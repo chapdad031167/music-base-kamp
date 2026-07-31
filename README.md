@@ -68,10 +68,10 @@ text). If it ever changes, find-and-replace the old address in `index.html`.
 3. The site goes live at `https://YOUR-USERNAME.github.io/music-base-kamp/` in a
    minute or two. Switch the form to Formspree first (see the form section).
 
-Once a real domain exists, update `index.html`:
-
-- make the `og:image` URL absolute (e.g. `https://yourdomain.com/assets/mike-kamper-1200.jpg`) and add an `og:url` meta tag
-- add a `"url"` property to the JSON-LD `LocalBusiness` block
+The site's canonical URL (`https://musicbasekamp.netlify.app`) is baked into
+`index.html` (canonical tag, `og:url`, `og:image`, JSON-LD `url`/`image`),
+`robots.txt`, and `sitemap.xml`. If a custom domain is added later,
+find-and-replace `musicbasekamp.netlify.app` across those three files.
 
 ## Contact form (wired for Netlify Forms)
 
